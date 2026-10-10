@@ -3,7 +3,7 @@
 <details>
 <summary>Mod Developers</summary>
 
-- Getting Started<br>
-- Shard API
-- Monumenta Class API
+- [Getting Started](https://github.com/gradleuu/Monumentum/wiki)
+- [Shard API](https://github.com/gradleuu/Monumentum/wiki)
+- [Monumenta Class API](https://github.com/gradleuu/Monumentum/wiki)
 </details>
