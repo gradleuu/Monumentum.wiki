@@ -1,6 +1,6 @@
 [Home](https://github.com/gradleuu/Monumentum/wiki)
 
-<details>
+<details open>
 <summary>Mod Developers</summary>
 
 - [Getting Started↗](https://github.com/gradleuu/Monumentum/wiki)
